@@ -1,0 +1,7 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Khmer:wght@400;500;600;700&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root{color-scheme:light}*{box-sizing:border-box}body{margin:0;background:#fbf8f1;color:#29251f;font-family:'Noto Sans Khmer',sans-serif}
+.hero{background:radial-gradient(circle at 50% 15%,#fff8e8 0,#fbf8f1 48%,#f2e8d7 100%)}
+.gold-border{border:1px solid rgba(185,149,82,.35)}
